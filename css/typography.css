@@ -42,24 +42,19 @@ h1, .hero h1, .pagehead h1 { font-size: var(--type-h1); line-height: var(--leadi
 h2, .prose h2, .children h2 { font-size: var(--type-h2); }
 h3, .service-card h3, .salon h3, .steps h3,
 .article-card h2, .article-card h3, .doctors h2, .request-card-title { font-size: var(--type-h3); }
-h4, h5, h6, .booking h2, .callback-dialog h2, .contact-note h2 { font-size: var(--type-h4); }
-p, li, .prose, .lead, .children .lead, summary, .callback-dialog > p { font-size: var(--type-body); line-height: var(--leading-body); letter-spacing: var(--tracking-body); }
+h4, h5, h6, .booking h2, .contact-note h2 { font-size: var(--type-h4); }
+p, li, .prose, .lead, .children .lead, summary { font-size: var(--type-body); line-height: var(--leading-body); letter-spacing: var(--tracking-body); }
 em { font-family: inherit; font-style: italic; font-weight: inherit; }
 strong, b, .legal-document strong { font-weight: var(--weight-semibold); }
-.service-card p, .steps p, .salon p, .article-card p, .booking p, details p,
-.section-title > p, .footergrid p, .cookie-inner p, .callback-status {
+.service-card p, .steps p, .salon p, .article-card p, .booking p, details p, .section-title > p, .footergrid p, .cookie-inner p {
   font-size: var(--type-secondary); line-height: var(--leading-body);
 }
-.button, .header-call, .cookie-accept { font-size: var(--type-secondary); font-weight: var(--weight-semibold); line-height: var(--leading-ui); }
-.header nav a, .header__phone, .menu, .textlink, .maplink, .footergrid a:not(.brand),
-.article-card > span:last-child, #callback-form > label:not(.callback-consent) {
+.button, .cookie-accept { font-size: var(--type-secondary); font-weight: var(--weight-semibold); line-height: var(--leading-ui); }
+.header nav a, .header__phone, .menu, .textlink, .maplink, .footergrid a:not(.brand), .article-card > span:last-child {
   font-size: var(--type-secondary); font-weight: var(--weight-medium); line-height: var(--leading-ui);
 }
 .header__phone { font-weight: var(--weight-bold); }
-.header-call { font-weight: var(--weight-regular); }
-.eyebrow, .service-card .index, .topline, .hero-bottom, .image-tag, .salon .hours,
-.footnote, .legal, .crumb, .medical, .cookie-reopen, #callback-form small,
-.callback-consent, .art-caption, .offer-art span {
+.eyebrow, .service-card .index, .topline, .hero-bottom, .image-tag, .salon .hours, .footnote, .legal, .crumb, .medical, .cookie-reopen, .art-caption, .offer-art span {
   font-size: var(--type-caption); font-weight: var(--weight-regular); line-height: var(--leading-body);
 }
 .eyebrow, .service-card .index { font-weight: var(--weight-medium); letter-spacing: var(--tracking-label); }
@@ -78,12 +73,9 @@ strong, b, .legal-document strong { font-weight: var(--weight-semibold); }
 .brand-sub { font-size: var(--type-caption); font-weight: var(--weight-regular); line-height: var(--leading-ui); letter-spacing: var(--tracking-label); }
 /* Decorative glyphs derive from the scale rather than creating more text styles. */
 .brand-mark { font-family: inherit; font-size: var(--type-h1); font-weight: var(--weight-regular); line-height: var(--leading-display); }
-.arrow, .button span, .dialog-close, .cookie-close { font-size: var(--type-h3); font-weight: var(--weight-regular); line-height: var(--leading-display); }
+.arrow, .button span, .cookie-close { font-size: var(--type-h3); font-weight: var(--weight-regular); line-height: var(--leading-display); }
 .offer-art { font-family: inherit; font-size: calc(var(--type-h1) * 3); font-weight: var(--weight-regular); line-height: var(--leading-heading); }
 .offer-art span { font-family: inherit; }
-#callback-form > input { font-family: inherit; font-size: var(--type-body); font-weight: var(--weight-regular); line-height: var(--leading-body); }
-/* Forms remain at least 16px to avoid focus zoom on mobile browsers. */
-#callback-form > input { font-size: max(1rem, var(--type-body)); }
 /* Slightly larger readable nav labels need the mobile disclosure until there is room. */
 @media (min-width: 1000px) and (max-width: 1199px) {
   .header nav { display: none; }
