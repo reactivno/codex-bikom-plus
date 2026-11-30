@@ -51,7 +51,7 @@ strong, b, .legal-document strong { font-weight: var(--weight-semibold); }
   font-size: var(--type-secondary); line-height: var(--leading-body);
 }
 .button, .header-call, .cookie-accept { font-size: var(--type-secondary); font-weight: var(--weight-semibold); line-height: var(--leading-ui); }
-.header nav a, .menu, .textlink, .maplink, .footergrid a:not(.brand),
+.header nav a, .header__phone, .menu, .textlink, .maplink, .footergrid a:not(.brand),
 .article-card > span:last-child, #callback-form > label:not(.callback-consent) {
   font-size: var(--type-secondary); font-weight: var(--weight-medium); line-height: var(--leading-ui);
 }
