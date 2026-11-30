@@ -25,7 +25,7 @@ const HTML_PAGE_PATHS = [
     'novosti/ochkovye-opravy-sovershenstvo-stilya',
     'akcii', 'detskie-ochki', 'politika-konfidencialnosti', 'soglasie-na-obrabotku-pd',
     'diagnostika-zreniya', 'kompyuternaya-diagnostika', 'nochnye-linzy',
-    'lechenie', 'lechenie-keratokonusa',
+    'lechenie', 'lechenie-keratokonusa', 'podbor-skleralnyh-linz',
 ];
 
 // Служебные каталоги: наружу не отдаются. Apache закрывает их rewrite-ом,
