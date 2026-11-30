@@ -55,6 +55,8 @@ strong, b, .legal-document strong { font-weight: var(--weight-semibold); }
 .article-card > span:last-child, #callback-form > label:not(.callback-consent) {
   font-size: var(--type-secondary); font-weight: var(--weight-medium); line-height: var(--leading-ui);
 }
+.header__phone { font-weight: var(--weight-bold); }
+.header-call { font-weight: var(--weight-regular); }
 .eyebrow, .service-card .index, .topline, .hero-bottom, .image-tag, .salon .hours,
 .footnote, .legal, .crumb, .medical, .cookie-reopen, #callback-form small,
 .callback-consent, .art-caption, .offer-art span {
