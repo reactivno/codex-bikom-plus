@@ -16,7 +16,6 @@ function writeCookieFlag(store,key,value){try{store.setItem(key,value)}catch{/* 
 function updateCookieSpace(){document.documentElement.style.setProperty("--cookie-height",`${cookieBanner.hidden?0:cookieBanner.offsetHeight}px`)}
 function showCookieNotice(){cookieBanner.hidden=false;document.body.classList.add("cookie-visible");updateCookieSpace()}
 function hideCookieNotice(){cookieBanner.hidden=true;document.body.classList.remove("cookie-visible");updateCookieSpace()}
-// No analytics or advertising cookies are loaded by this site.
 if(!readCookieFlag(localStorage,"bikom-cookie-ack-v1")&&!readCookieFlag(sessionStorage,"bikom-cookie-dismissed-v1"))showCookieNotice();
 cookieAccept.addEventListener("click",()=>{writeCookieFlag(localStorage,"bikom-cookie-ack-v1","acknowledged");hideCookieNotice();cookieReopen.focus({preventScroll:true})});
 cookieClose.addEventListener("click",()=>{writeCookieFlag(sessionStorage,"bikom-cookie-dismissed-v1","dismissed");hideCookieNotice();cookieReopen.focus({preventScroll:true})});
