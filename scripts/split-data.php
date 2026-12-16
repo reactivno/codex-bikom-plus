@@ -43,14 +43,16 @@ foreach (array_slice($argv ?? [], 1) as $argument) {
 }
 
 // --site-url передан (даже пустым): канонический адрес не должен упасть на localhost.
-// Разрешён только абсолютный http(s)-адрес без пути и слэша на конце: схема зависит от
+// Разрешён только абсолютный http(s)-адрес без пути: схема зависит от
 // хостинга, а не от кода (сайт без TLS получает http-адрес, см. README).
 if (array_key_exists('site-url', $cliOptions)) {
-    $value = trim((string) $cliOptions['site-url']);
+    // Адрес из настроек хостинга часто копируют со слэшем в конце.
+    $value = rtrim(trim((string) $cliOptions['site-url']), '/');
     if (preg_match('#^https?://[a-z0-9.-]+$#i', $value) !== 1) {
-        fwrite(STDERR, "--site-url должен быть абсолютным http(s)-адресом без пути и слэша: \"$value\"\n");
+        fwrite(STDERR, "--site-url должен быть абсолютным http(s)-адресом без пути: \"$value\"\n");
         exit(1);
     }
+    $cliOptions['site-url'] = $value;
 }
 
 $siteUrl = site_url($cliOptions['site-url'] ?? null);
